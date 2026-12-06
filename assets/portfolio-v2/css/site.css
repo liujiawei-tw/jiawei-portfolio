@@ -57,6 +57,8 @@
 .smartline-diagram{overflow-x:auto;max-width:100%;border:1px solid var(--rule);border-radius:10px;background:#fff;padding:8px}
 .smartline-page .table-scroll:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 .table-hint{font-size:14px;color:var(--muted)}
+.demo-login{max-width:640px;padding:20px 24px;margin:24px 0;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
+.demo-login h2{font-size:20px;margin:0 0 12px;line-height:1.4}.demo-login dl{margin:0}.demo-login dl>div{display:grid;grid-template-columns:minmax(110px,1fr) 2fr;gap:16px;padding:8px 0;border-top:1px solid var(--rule)}.demo-login dd{margin:0;overflow-wrap:anywhere}.demo-login p{margin:12px 0 0}.demo-login code{font-size:1rem;color:var(--ink)}
 .smartline-diagram svg{display:block;width:100%;height:auto;min-width:760px}
 @media(max-width:767px){.smartline-story{padding:24px}.smartline-diagram svg{min-width:320px}.smartline-diagram .desktop-diagram{display:none}}
 @media(min-width:768px){.smartline-diagram .mobile-diagram{display:none}}
