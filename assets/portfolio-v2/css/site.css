@@ -41,3 +41,22 @@
 .diagram-picture img{display:block;width:100%;height:auto}
 @media(max-width:1023px){.toc-group{display:grid;grid-template-columns:9rem minmax(0,1fr);align-items:start;gap:4px}.toc-group-label{padding-top:8px}.toc-group a{display:inline-flex;align-items:center;margin-right:8px}}
 @media(max-width:767px){.tech-summary{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px}.toc-group{grid-template-columns:1fr;gap:0;margin-bottom:8px}.toc-group-label{margin:8px 4px 0}.diagram-scroll{padding:8px}.project-shot img,.hero-shot img,.project-hero-shot img,.wide-shot img{aspect-ratio:auto;object-fit:contain;background:var(--surface)}}
+
+/* SmartLine inherits the portfolio layout and its own frontend tokens. */
+.smartline-page{--page:#F1F3F5;--surface:#fff;--surface-soft:#E4F2F0;--ink:#172C34;--muted:#596C79;--rule:#DCE3E8;--focus:#087C78}
+.smartline-page header{background:var(--page)}
+.smartline-story{padding:32px;background:#F1F3F5;border:1px solid #DCE3E8;border-radius:12px;color:#172C34}
+.smartline-story h3{font-size:clamp(24px,3vw,34px);line-height:1.3;margin:0 0 24px;color:#172C34}
+.smartline-story ol{padding:0;margin:0;list-style:none;counter-reset:workflow}
+.smartline-story li{counter-increment:workflow;display:grid;grid-template-columns:32px 1fr;gap:12px;padding:16px 0;border-top:1px solid #DCE3E8}
+.smartline-story li::before{content:counter(workflow);color:#087C78;font-weight:700}
+.smartline-story strong,.smartline-story span{display:block}.smartline-story span{color:#596C79;font-size:15px}
+.smartline-story p{color:#596C79;font-size:14px;margin-bottom:0}
+.media-pending{border:1px solid var(--rule);background:var(--surface);padding:24px;border-radius:10px}
+.media-pending p{margin:0}.business-intro{max-width:70ch;color:var(--muted)}
+.smartline-diagram{overflow-x:auto;max-width:100%;border:1px solid var(--rule);border-radius:10px;background:#fff;padding:8px}
+.smartline-page .table-scroll:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.table-hint{font-size:14px;color:var(--muted)}
+.smartline-diagram svg{display:block;width:100%;height:auto;min-width:760px}
+@media(max-width:767px){.smartline-story{padding:24px}.smartline-diagram svg{min-width:320px}.smartline-diagram .desktop-diagram{display:none}}
+@media(min-width:768px){.smartline-diagram .mobile-diagram{display:none}}
